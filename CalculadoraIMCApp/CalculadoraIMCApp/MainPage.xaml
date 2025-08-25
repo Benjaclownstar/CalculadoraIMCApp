@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CalculadoraIMCApp.MainPage"
+             Title="Calculadora IMC">
+    <StackLayout Padding="30" Spacing="15">
+        <Label Text="Peso (kg):" />
+        <Entry x:Name="PesoEntry" Placeholder="Ej: 70" Keyboard="Numeric"/>
+
+        <Label Text="Altura (m):" />
+        <Entry x:Name="AlturaEntry" Placeholder="Ej: 1.75" Keyboard="Numeric"/>
+
+        <Button Text="Calcular IMC" Clicked="OnCalcularClicked" />
+
+        <Label x:Name="ResultadoLabel"
+               Text=""
+               FontSize="Medium"
+               TextColor="DarkBlue"
+               HorizontalOptions="Center" />
+    </StackLayout>
+</ContentPage>
+

@@ -1,0 +1,15 @@
+C:\Users\ST_ADM\source\repos\CalculadoraIMCApp\CalculadoraIMCApp\CalculadoraIMCApp\bin\Debug\netstandard2.0\CalculadoraIMCApp.deps.json
+C:\Users\ST_ADM\source\repos\CalculadoraIMCApp\CalculadoraIMCApp\CalculadoraIMCApp\bin\Debug\netstandard2.0\CalculadoraIMCApp.dll
+C:\Users\ST_ADM\source\repos\CalculadoraIMCApp\CalculadoraIMCApp\CalculadoraIMCApp\bin\Debug\netstandard2.0\ref\CalculadoraIMCApp.dll
+C:\Users\ST_ADM\source\repos\CalculadoraIMCApp\CalculadoraIMCApp\CalculadoraIMCApp\bin\Debug\netstandard2.0\CalculadoraIMCApp.pdb
+C:\Users\ST_ADM\source\repos\CalculadoraIMCApp\CalculadoraIMCApp\CalculadoraIMCApp\obj\Debug\netstandard2.0\CalculadoraIMCApp.csproj.AssemblyReference.cache
+C:\Users\ST_ADM\source\repos\CalculadoraIMCApp\CalculadoraIMCApp\CalculadoraIMCApp\obj\Debug\netstandard2.0\CalculadoraIMCApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ST_ADM\source\repos\CalculadoraIMCApp\CalculadoraIMCApp\CalculadoraIMCApp\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Users\ST_ADM\source\repos\CalculadoraIMCApp\CalculadoraIMCApp\CalculadoraIMCApp\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+C:\Users\ST_ADM\source\repos\CalculadoraIMCApp\CalculadoraIMCApp\CalculadoraIMCApp\obj\Debug\netstandard2.0\CalculadoraIMCApp.AssemblyInfoInputs.cache
+C:\Users\ST_ADM\source\repos\CalculadoraIMCApp\CalculadoraIMCApp\CalculadoraIMCApp\obj\Debug\netstandard2.0\CalculadoraIMCApp.AssemblyInfo.cs
+C:\Users\ST_ADM\source\repos\CalculadoraIMCApp\CalculadoraIMCApp\CalculadoraIMCApp\obj\Debug\netstandard2.0\CalculadoraIMCApp.csproj.CoreCompileInputs.cache
+C:\Users\ST_ADM\source\repos\CalculadoraIMCApp\CalculadoraIMCApp\CalculadoraIMCApp\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Users\ST_ADM\source\repos\CalculadoraIMCApp\CalculadoraIMCApp\CalculadoraIMCApp\obj\Debug\netstandard2.0\CalculadoraIMCApp.dll
+C:\Users\ST_ADM\source\repos\CalculadoraIMCApp\CalculadoraIMCApp\CalculadoraIMCApp\obj\Debug\netstandard2.0\refint\CalculadoraIMCApp.dll
+C:\Users\ST_ADM\source\repos\CalculadoraIMCApp\CalculadoraIMCApp\CalculadoraIMCApp\obj\Debug\netstandard2.0\CalculadoraIMCApp.pdb
